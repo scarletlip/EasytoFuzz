@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local agent / temp artifacts
+.codex_tmp/
+current_ui.png
+popup_widget_*.png
+FuzzMVP_Mac_风格界面预览.png
+
+# Build outputs
+build/
+dist/
+*.spec.bak
+
+# Local databases and runtime state
+fuzzmvp_results.db
+fuzzmvp_results.db-shm
+fuzzmvp_results.db-wal
+telepathy_results.db
+telepathy_results.db-shm
+telepathy_results.db-wal
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

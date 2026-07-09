@@ -1,0 +1,37 @@
+# 用户名字典示例 - 用于登录枚举
+# 每行一个用户名，将被替换到 FUZZ 位置
+
+admin
+administrator
+root
+test
+guest
+user
+demo
+superadmin
+operator
+manager
+support
+info
+contact
+webmaster
+sysadmin
+system
+service
+ftp
+mail
+backup
+default
+anonymous
+public
+debug
+qa
+dev
+developer
+operator1
+admin1
+admin2
+test1
+test2
+user1
+user2
